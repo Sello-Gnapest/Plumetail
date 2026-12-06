@@ -1,0 +1,6 @@
+{
+  "name": "Plumetail",
+  "description": "An arcade forest flight game where eating woodland fruit grows your feathered tail as you weave through a procedurally generated forest at escalating speed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

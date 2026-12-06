@@ -1,11 +1,35 @@
-<div align="center">
+# 🐦 Plumetail
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Eat woodland fruit to grow your feathered tail. Thread the living canopy as the forest accelerates.**
 
-  <h1>Built with AI Studio</h2>
+Plumetail is a 2D forest flight arcade game built with Vite. Guide your bird through a procedurally generated woodland, snatching fruit to extend your trailing feathered tail while weaving past escalating forest hazards across shifting biomes.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+---
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## ✨ Features
 
-</div>
+- **Dynamic Tail Growth:** Collect woodland fruit to lengthen your trailing body—making every tight gap a high-stakes maneuver.
+- **Procedural Forest & Biomes:** Endless canopy generation that shifts through distinct woodland biomes as your speed steadily increases.
+- **Escalating Obstacles:** Dodge ancient tree trunks, swaying bramble vines, split-canopy forks, and telegraphed Thornwing Beetles.
+- **Procedural Audio:** Built-in dynamic sound effects with quick mute toggling.
+- **High Score Tracking:** Tracks your personal best run locally.
+
+---
+
+## 🍒 Fruit & Power-Ups
+
+| Fruit | Effect |
+| :--- | :--- |
+| 🔴 **Berry** | **+1 Tail** length |
+| 🟡 **Sunpeach** | **+35 Bonus Points** |
+| 🟢 **Moonfig** | **+2 Tail** length & grants a **one-hit Leaf Shield** |
+
+---
+
+## 🎮 Controls
+
+| Action | Input |
+| :--- | :--- |
+| **Flap** | `Space` / `W` / `Up Arrow` / `Left Click` / `Tap` |
+| **Pause** | `Esc` / `P` |
+| **Toggle Audio** | `M` |
